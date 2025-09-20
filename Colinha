@@ -1,0 +1,12 @@
+Public -> qualquer cogigo dentro ou fora da classe
+uso-> metodos que define o comportamento da classe como Salvar() ou Exibir()
+
+protected -> A propria classe e classes que a herdam
+uso-> Propriedades e metodos que devem ser compartilhados entre classes pai e filha, como o numeroChassi
+
+private -> Apenas a propria classe
+Uso -> Propriedades internas que não devem ser modificadas por ninguem, como um ID gerado automaticamente.
+
+$this -> faz referencia ao objeto atual da classe
+
+
